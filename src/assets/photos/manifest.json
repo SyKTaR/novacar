@@ -187,5 +187,50 @@
       800,
       1200
     ]
+  },
+  "peinture-teinte-nacree": {
+    "width": 1448,
+    "height": 1086,
+    "widths": [
+      240,
+      800,
+      1448
+    ]
+  },
+  "peinture-retroviseur": {
+    "width": 1448,
+    "height": 1086,
+    "widths": [
+      240,
+      800,
+      1448
+    ]
+  },
+  "peinture-elargisseur": {
+    "width": 1448,
+    "height": 1086,
+    "widths": [
+      240,
+      800,
+      1448
+    ]
+  },
+  "peinture-baguette-porte": {
+    "width": 1448,
+    "height": 1086,
+    "widths": [
+      240,
+      800,
+      1448
+    ]
+  },
+  "peinture-optique": {
+    "width": 1448,
+    "height": 1086,
+    "widths": [
+      240,
+      800,
+      1448
+    ]
   }
 }

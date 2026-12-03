@@ -22,6 +22,11 @@ SOURCES = {
     "prestations/jante-polie-biton.jpg": "jante-polie-biton",
     "prestations/jante-noire.jpg": "jante-noire",
     "prestations/jante-anthracite-etrier-jaune.jpg": "jante-anthracite-etrier-jaune",
+    "prestations/peinture-teinte-nacree.png": "peinture-teinte-nacree",
+    "prestations/peinture-retroviseur.png": "peinture-retroviseur",
+    "prestations/peinture-elargisseur.png": "peinture-elargisseur",
+    "prestations/peinture-baguette-porte.png": "peinture-baguette-porte",
+    "prestations/peinture-optique.png": "peinture-optique",
     # visuels déjà en place, conservés (pas de nouvelle photo fournie)
     "legacy/janteschromes.jpg": "jante-chrome",
     "legacy/lustrage_avant.jpg": "lustrage-avant",
