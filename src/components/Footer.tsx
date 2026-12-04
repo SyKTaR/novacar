@@ -1,4 +1,5 @@
 import logoNovacar from "../assets/brand/logo-wordmark-blanc.png";
+import logoKliv from "../assets/brand/logo-kliv-blanc.png";
 import { SITE_NAVIGATION } from "../data/navigation";
 import { requestReopenConsentBanner } from "../lib/consent";
 import { getGa4MeasurementId } from "../lib/analytics";
@@ -141,6 +142,16 @@ export default function Footer() {
             )}
           </ul>
         </nav>
+        <a
+          className="footer-credit"
+          href="https://www.kliv-agency.fr"
+          target="_blank"
+          rel="noopener"
+          aria-label="Site conçu par Kliv Agency (nouvel onglet)"
+        >
+          <span>Site conçu par</span>
+          <img src={logoKliv} alt="" width="232" height="59" />
+        </a>
       </div>
     </footer>
   );
